@@ -786,3 +786,8 @@
 - `entity:character-ai` — 2026-11-27 — State AGs challenge plan to auction private chats — [briefing](../daily/2026-11-27.md)
 - `entity:amazon` — 2026-11-27 — In talks to lift block on Meta's Muse agent — [briefing](../daily/2026-11-27.md)
 - `entity:meta` — 2026-11-27 — Muse access talks with Amazon — [briefing](../daily/2026-11-27.md)
+
+- `entity:anthropic` — 2026-11-28 — Denies Claude is trained to sabotage work — [briefing](../daily/2026-11-28.md)
+- `entity:openai` — 2026-11-28 — Countersues Apple — [briefing](../daily/2026-11-28.md)
+- `entity:apple` — 2026-11-28 — Target of OpenAI countersuit; own suit alleges trade-secret theft — [briefing](../daily/2026-11-28.md)
+- `entity:sakana-ai` — 2026-11-28 — Plans Sawara foundation model for Japan — [briefing](../daily/2026-11-28.md)

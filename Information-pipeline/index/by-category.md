@@ -632,3 +632,12 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 📈 Industry Analysis — 2026-11-27
 - Amazon and Meta reportedly negotiate access for Muse shopping agent — [briefing](../daily/2026-11-27.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-11-28
+- Anthropic denies Claude is trained to sabotage work; acknowledges Fable 5.2 AI-research limits — [briefing](../daily/2026-11-28.md)
+
+### 💰 Business & Funding — 2026-11-28
+- OpenAI countersues Apple over vendor pressure and hiring restrictions — [briefing](../daily/2026-11-28.md)
+
+### 🧠 Models & Capabilities — 2026-11-28
+- Sakana AI plans Sawara, a Japan-focused foundation model (training starts Nov) — [briefing](../daily/2026-11-28.md)
