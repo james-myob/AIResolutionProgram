@@ -187,6 +187,9 @@
 
 ## 💰 Business & Funding
 
+### 2026-11-29
+- Rocket, a Lovable and Replit rival from India, is winding down — [briefing](../daily/2026-11-29.md)
+
 ### 2026-11-17
 - Dreamteam raises $53M for AI-native CRM; OpenAI–LVMH media; ElevenLabs buys Kotoba — [briefing](../daily/2026-11-17.md)
 

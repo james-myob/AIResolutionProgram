@@ -9,6 +9,7 @@
 - 2026-05-20 — Led Exa Labs $250M Series at $2.2B — [briefing](../daily/2026-05-20.md)
 
 ## `entity:salesforce`
+- 2026-11-29 — Salesforce Ventures led Rocket's 2025 $15M seed; Rocket now winding down — [briefing](../daily/2026-11-29.md)
 - 2026-09-18 — Launches AIforce connectivity layer (Claudeforce, Slackforce, Agentforce Coworker) at Dreamforce, with Altman and Amodei both on stage — [briefing](../daily/2026-09-18.md)
 
 ## `entity:mistral`
@@ -791,3 +792,6 @@
 - `entity:openai` — 2026-11-28 — Countersues Apple — [briefing](../daily/2026-11-28.md)
 - `entity:apple` — 2026-11-28 — Target of OpenAI countersuit; own suit alleges trade-secret theft — [briefing](../daily/2026-11-28.md)
 - `entity:sakana-ai` — 2026-11-28 — Plans Sawara foundation model for Japan — [briefing](../daily/2026-11-28.md)
+
+## `entity:rocket`
+- 2026-11-29 — Indian vibe-coding startup shutting down 31 Dec after funding round cancelled — [briefing](../daily/2026-11-29.md)
