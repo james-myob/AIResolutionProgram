@@ -36,3 +36,6 @@ A concept earns an entry when the term is genuinely new in the discourse or bein
 
 ## `concept:looped-transformer`
 - 2026-11-24 — Same layers re-run several times per token for more depth without more parameters (Z.ai GLM-5.4, Thinking Machines Inkling 2 Mini) — [briefing](../daily/2026-11-24.md)
+
+## `concept:recursive-self-improvement-speed-limit`
+- 2026-11-30 — Mandatory wait before a new model is used to build its successor (Amodei: 60-90 days proposed; Anthropic 14 days voluntary) — [briefing](../daily/2026-11-30.md)

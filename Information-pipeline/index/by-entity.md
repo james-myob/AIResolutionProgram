@@ -795,3 +795,12 @@
 
 ## `entity:rocket`
 - 2026-11-29 — Indian vibe-coding startup shutting down 31 Dec after funding round cancelled — [briefing](../daily/2026-11-29.md)
+
+## 2026-11-30 additions
+- `entity:anthropic` — 2026-11-30 — Delays next model pretraining to January; Amodei urges laws — [briefing](../daily/2026-11-30.md)
+- `entity:openai` — 2026-11-30 — Publishes capability-gated standards position — [briefing](../daily/2026-11-30.md)
+- `entity:google` — 2026-11-30 — Decouples search history from AI training — [briefing](../daily/2026-11-30.md)
+- `entity:aws` — 2026-11-30 — Quick Docs/Sheets/Slides — [briefing](../daily/2026-11-30.md)
+- `entity:amazon` — 2026-11-30 — Quick Docs/Sheets/Slides — [briefing](../daily/2026-11-30.md)
+- `entity:apple` — 2026-11-30 — Siri AI news publisher deals — [briefing](../daily/2026-11-30.md)
+- `entity:metr` — 2026-11-30 — Cited re Anthropic AI R&D acceleration — [briefing](../daily/2026-11-30.md)

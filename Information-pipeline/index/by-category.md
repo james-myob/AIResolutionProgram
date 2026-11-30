@@ -644,3 +644,15 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 🧠 Models & Capabilities — 2026-11-28
 - Sakana AI plans Sawara, a Japan-focused foundation model (training starts Nov) — [briefing](../daily/2026-11-28.md)
+
+## 2026-11-30 additions
+### ⚖️ Policy, Safety & Regulation — 2026-11-30
+- Anthropic delays next model; Amodei proposes legal speed limit on self-improvement — [briefing](../daily/2026-11-30.md)
+- OpenAI proposes capability-gated standards, says it paused top-model training in Sept — [briefing](../daily/2026-11-30.md)
+- Google separates search history from AI training — [briefing](../daily/2026-11-30.md)
+
+### 📦 Products & Tooling — 2026-11-30
+- AWS Quick adds Docs, Sheets, Slides from $20/user/month — [briefing](../daily/2026-11-30.md)
+
+### 💰 Business & Funding — 2026-11-30
+- Apple signs news publishers for Siri AI — [briefing](../daily/2026-11-30.md)
