@@ -804,3 +804,12 @@
 - `entity:amazon` — 2026-11-30 — Quick Docs/Sheets/Slides — [briefing](../daily/2026-11-30.md)
 - `entity:apple` — 2026-11-30 — Siri AI news publisher deals — [briefing](../daily/2026-11-30.md)
 - `entity:metr` — 2026-11-30 — Cited re Anthropic AI R&D acceleration — [briefing](../daily/2026-11-30.md)
+
+- `entity:amazon` — 2026-12-01 — Releases Ergo open-weight model — [briefing](../daily/2026-12-01.md)
+- `entity:aws` — 2026-12-01 — Ergo; OpenAI models on Bedrock — [briefing](../daily/2026-12-01.md)
+- `entity:openai` — 2026-12-01 — GPT-6 Cyber/Sol/Luna on Bedrock; low reward-hacking rate — [briefing](../daily/2026-12-01.md)
+- `entity:anthropic` — 2026-12-01 — Low reward-hacking rate in Gray Swan tracker — [briefing](../daily/2026-12-01.md)
+- `entity:gray-swan` — 2026-12-01 — Frontier Hazard Tracker — [briefing](../daily/2026-12-01.md)
+- `entity:aries-global` — 2026-12-01 — $500M non-dilutive financing — [briefing](../daily/2026-12-01.md)
+- `entity:general-catalyst` — 2026-12-01 — Funds Aries Global — [briefing](../daily/2026-12-01.md)
+- `entity:character-ai` — 2026-12-01 — Bankruptcy user-data sale — [briefing](../daily/2026-12-01.md)

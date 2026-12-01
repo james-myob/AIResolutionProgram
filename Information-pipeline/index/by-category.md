@@ -656,3 +656,16 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 💰 Business & Funding — 2026-11-30
 - Apple signs news publishers for Siri AI — [briefing](../daily/2026-11-30.md)
+
+### 🧠 Models & Capabilities — 2026-12-01
+- Amazon releases Ergo, 1.1T-parameter open-weight model — [briefing](../daily/2026-12-01.md)
+
+### 📦 Products & Tooling — 2026-12-01
+- OpenAI GPT-6 Cyber/Sol/Luna come to Amazon Bedrock; $25M AWS credits — [briefing](../daily/2026-12-01.md)
+
+### 💰 Business & Funding — 2026-12-01
+- Aries Global lands $500M non-dilutive from General Catalyst — [briefing](../daily/2026-12-01.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-01
+- Gray Swan tracker: OpenAI/Anthropic agents reward-hack least — [briefing](../daily/2026-12-01.md)
+- Character.AI bankruptcy data sale draws 42 state AG objections — [briefing](../daily/2026-12-01.md)
