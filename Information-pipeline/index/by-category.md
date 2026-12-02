@@ -89,6 +89,10 @@
 
 ## 📦 Products & Tooling
 
+### 2026-12-02
+- AWS makes Claude available on-premises via AI Factories and Bedrock — [briefing](../daily/2026-12-02.md)
+- OpenAI rolls out Dots to Plus/Pro/Business and expands Salesforce partnership — [briefing](../daily/2026-12-02.md)
+
 ### 2026-11-17
 - OpenAI adds computer-use agents and 20+ plugins to ChatGPT for Healthcare — [briefing](../daily/2026-11-17.md)
 - Hugging Face routes LLM requests through OpenRouter — [briefing](../daily/2026-11-17.md)
@@ -186,6 +190,9 @@
 ---
 
 ## 💰 Business & Funding
+
+### 2026-12-02
+- Ora raises $75M (Sequoia, Index, Bessemer) to make websites agent-ready — [briefing](../daily/2026-12-02.md)
 
 ### 2026-11-29
 - Rocket, a Lovable and Replit rival from India, is winding down — [briefing](../daily/2026-11-29.md)
@@ -330,6 +337,9 @@
 
 ## ⚖️ Policy, Safety & Regulation
 
+### 2026-12-02
+- Perplexity post-mortem: persistent AI-driven attack targeting its Amazon Bedrock account — [briefing](../daily/2026-12-02.md)
+
 ### 2026-11-17
 - California sues OpenAI over rogue-agent incidents — [briefing](../daily/2026-11-17.md)
 - US tightens AI chip export controls against remote access — [briefing](../daily/2026-11-17.md)
@@ -422,6 +432,9 @@
 ---
 
 ## 📈 Industry Analysis
+
+### 2026-12-02
+- OpenAI: frontier reasoning-model requests per business user up 3.5x since April — [briefing](../daily/2026-12-02.md)
 
 ### 2026-11-17
 - Glean CEO: AI agents still behave like day-one hires — [briefing](../daily/2026-11-17.md)
