@@ -821,3 +821,11 @@
 - `entity:sequoia` — 2026-12-02 — Backs Ora — [briefing](../daily/2026-12-02.md)
 - `entity:bessemer` — 2026-12-02 — Backs Ora — [briefing](../daily/2026-12-02.md)
 - `entity:perplexity` — 2026-12-02 — Post-mortem on AI-driven attack — [briefing](../daily/2026-12-02.md)
+
+- `entity:openai` — 2026-12-03 — Keeps Cursor/Grok Build access; alignment measurement; post-quantum statement — [briefing](../daily/2026-12-03.md)
+- `entity:anthropic` — 2026-12-03 — Signs post-quantum cryptography joint statement — [briefing](../daily/2026-12-03.md)
+- `entity:spacex` — 2026-12-03 — New OpenAI deal keeps Grok Build (ex-Cursor) on OpenAI models — [briefing](../daily/2026-12-03.md)
+- `entity:cursor` — 2026-12-03 — Model access restored, product now Grok Build — [briefing](../daily/2026-12-03.md)
+- `entity:nvidia` — 2026-12-03 — B200 rental prices up; Huang smuggling/board comments — [briefing](../daily/2026-12-03.md)
+- `entity:aikido` — 2026-12-03 — $370M Series C at $4B — [briefing](../daily/2026-12-03.md)
+- `entity:dew` — 2026-12-03 — Arc-style AI browser launch — [briefing](../daily/2026-12-03.md)

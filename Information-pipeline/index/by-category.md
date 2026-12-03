@@ -682,3 +682,21 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 ### ⚖️ Policy, Safety & Regulation — 2026-12-01
 - Gray Swan tracker: OpenAI/Anthropic agents reward-hack least — [briefing](../daily/2026-12-01.md)
 - Character.AI bankruptcy data sale draws 42 state AG objections — [briefing](../daily/2026-12-01.md)
+
+## 2026-12-03 additions
+
+### 📦 Products & Tooling — 2026-12-03
+- OpenAI keeps Cursor (now Grok Build) on its models after new SpaceX deal — [briefing](../daily/2026-12-03.md)
+- Dew launches Arc-style browser with AI agents — [briefing](../daily/2026-12-03.md)
+
+### 💰 Business & Funding — 2026-12-03
+- Aikido raises $370M at $4B valuation — [briefing](../daily/2026-12-03.md)
+
+### 🔬 Research & Papers — 2026-12-03
+- OpenAI sets out how it measures alignment — [briefing](../daily/2026-12-03.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-03
+- Big tech joint statement backing post-quantum cryptography migration — [briefing](../daily/2026-12-03.md)
+
+### 📈 Industry Analysis — 2026-12-03
+- GPU rental prices still haven't signalled an AI downturn — [briefing](../daily/2026-12-03.md)
