@@ -700,3 +700,15 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 📈 Industry Analysis — 2026-12-03
 - GPU rental prices still haven't signalled an AI downturn — [briefing](../daily/2026-12-03.md)
+
+## 2026-12-04 additions
+
+### 📦 Products & Tooling — 2026-12-04
+- Emergent and Replit add Google Ads campaign agents to AI app builders — [briefing](../daily/2026-12-04.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-04
+- Apollo Research says OpenAI is limiting its independent evaluators — [briefing](../daily/2026-12-04.md)
+
+### 📈 Industry Analysis — 2026-12-04
+- Huang's Senate testimony deepens Nvidia's export-control problem — [briefing](../daily/2026-12-04.md)
+- Compute cost as a brake on autonomous AI agents (Palisade self-replication data) — [briefing](../daily/2026-12-04.md)

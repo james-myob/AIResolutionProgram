@@ -829,3 +829,21 @@
 - `entity:nvidia` — 2026-12-03 — B200 rental prices up; Huang smuggling/board comments — [briefing](../daily/2026-12-03.md)
 - `entity:aikido` — 2026-12-03 — $370M Series C at $4B — [briefing](../daily/2026-12-03.md)
 - `entity:dew` — 2026-12-03 — Arc-style AI browser launch — [briefing](../daily/2026-12-03.md)
+
+## `entity:openai` (2026-12-04 addition)
+- 2026-12-04 — Apollo Research says OpenAI is restricting independent evaluator access — [briefing](../daily/2026-12-04.md)
+
+## `entity:nvidia` (2026-12-04 addition)
+- 2026-12-04 — Huang's Senate testimony deepens export-control scrutiny; Lutnick testifies 17 Dec — [briefing](../daily/2026-12-04.md)
+
+## `entity:perplexity` (2026-12-04 addition)
+- 2026-12-04 — Blocked autonomous AI hacker trying to steal Bedrock tokens (cited in compute/agents analysis) — [briefing](../daily/2026-12-04.md)
+
+## `entity:anthropic` (2026-12-04 addition)
+- 2026-12-04 — Claude Opus 4.6 passed Palisade self-replication test 81% of the time vs 6% for Opus 4 — [briefing](../daily/2026-12-04.md)
+
+## `entity:replit` (2026-12-04 addition)
+- 2026-12-04 — Adding Google Ads campaign tools to its app builder — [briefing](../daily/2026-12-04.md)
+
+## `entity:emergent` (2026-12-04 addition)
+- 2026-12-04 — Launches AI agent running Google Ads campaigns — [briefing](../daily/2026-12-04.md)
