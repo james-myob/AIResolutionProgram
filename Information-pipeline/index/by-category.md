@@ -712,3 +712,15 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 ### 📈 Industry Analysis — 2026-12-04
 - Huang's Senate testimony deepens Nvidia's export-control problem — [briefing](../daily/2026-12-04.md)
 - Compute cost as a brake on autonomous AI agents (Palisade self-replication data) — [briefing](../daily/2026-12-04.md)
+
+## 2026-12-05 additions
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-05
+- OpenAI and Anthropic say cryptography weaknesses they found are "not an immediate threat" — [briefing](../daily/2026-12-05.md)
+- YouTube cuts "fully AI" music from subscription payouts — [briefing](../daily/2026-12-05.md)
+
+### 💰 Business & Funding — 2026-12-05
+- OpenAI revenue reportedly flat near $50B annualised; ads ramp — [briefing](../daily/2026-12-05.md)
+
+### 📈 Industry Analysis — 2026-12-05
+- Nvidia's Huang probe continues; TSMC adds $100B in Arizona — [briefing](../daily/2026-12-05.md)

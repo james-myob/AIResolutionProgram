@@ -847,3 +847,21 @@
 
 ## `entity:emergent` (2026-12-04 addition)
 - 2026-12-04 — Launches AI agent running Google Ads campaigns — [briefing](../daily/2026-12-04.md)
+
+## `entity:openai` (2026-12-05 addition)
+- 2026-12-05 — Joint crypto-weakness statement with Anthropic; revenue reportedly flat near $50B, ads at $3B run rate — [briefing](../daily/2026-12-05.md)
+
+## `entity:anthropic` (2026-12-05 addition)
+- 2026-12-05 — Joint statement with OpenAI on cryptography weaknesses found separately by both labs — [briefing](../daily/2026-12-05.md)
+
+## `entity:cloudflare` (2026-12-05 addition)
+- 2026-12-05 — CEO Matthew Prince's speculation on RSA/elliptic-curve exposure — [briefing](../daily/2026-12-05.md)
+
+## `entity:youtube` (2026-12-05 addition)
+- 2026-12-05 — Excludes "fully AI" music from subscription payouts — [briefing](../daily/2026-12-05.md)
+
+## `entity:nvidia` (2026-12-05 addition)
+- 2026-12-05 — SEC filing faults own leadership as Huang probe continues — [briefing](../daily/2026-12-05.md)
+
+## `entity:tsmc` (2026-12-05 addition)
+- 2026-12-05 — Adds $100B to Arizona campus, stated total $265B — [briefing](../daily/2026-12-05.md)
