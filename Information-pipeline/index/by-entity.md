@@ -865,3 +865,12 @@
 
 ## `entity:tsmc` (2026-12-05 addition)
 - 2026-12-05 — Adds $100B to Arizona campus, stated total $265B — [briefing](../daily/2026-12-05.md)
+
+## 2026-12-06 additions
+- `entity:anthropic` — 2026-12-06 — Kaplan responds to OpenAI pretraining-loss "common limit" — [briefing](../daily/2026-12-06.md)
+- `entity:openai` — 2026-12-06 — Subject of Anthropic's pacing-frontier response — [briefing](../daily/2026-12-06.md)
+- `entity:anything` — 2026-12-06 — Shuts down AI app builder; hosting ends 4 Jan 2027 — [briefing](../daily/2026-12-06.md)
+- `entity:replit` — 2026-12-06 — Recommended migration path for Anything users — [briefing](../daily/2026-12-06.md)
+- `entity:pangram` — 2026-12-06 — CEO says AI detector not infallible — [briefing](../daily/2026-12-06.md)
+- `entity:substack` — 2026-12-06 — Has integrated Pangram — [briefing](../daily/2026-12-06.md)
+- `entity:a16z` — 2026-12-06 — Led Pangram's $50M raise — [briefing](../daily/2026-12-06.md)

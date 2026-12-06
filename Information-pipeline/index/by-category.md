@@ -724,3 +724,12 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 📈 Industry Analysis — 2026-12-05
 - Nvidia's Huang probe continues; TSMC adds $100B in Arizona — [briefing](../daily/2026-12-05.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-06
+- Anthropic responds to OpenAI's "common limit" idea for pacing frontier AI — [briefing](../daily/2026-12-06.md)
+
+### 💰 Business & Funding — 2026-12-06
+- Anything shuts down its AI app builder a year after a $100M valuation — [briefing](../daily/2026-12-06.md)
+
+### 📈 Industry Analysis — 2026-12-06
+- Pangram CEO: AI detector not "infallible" — [briefing](../daily/2026-12-06.md)
