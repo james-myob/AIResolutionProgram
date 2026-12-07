@@ -733,3 +733,13 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 📈 Industry Analysis — 2026-12-06
 - Pangram CEO: AI detector not "infallible" — [briefing](../daily/2026-12-06.md)
+
+### 🧠 Models & Capabilities — 2026-12-07
+- Cohere ships Transcribe 2 (2B) and a 450M Nano version — [briefing](../daily/2026-12-07.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-07
+- Nvidia's private deal with Beijing regulators linked to Chinese labs catching up — [briefing](../daily/2026-12-07.md)
+- OpenAI seeks dismissal of Tumbler Ridge suits as judge refuses to seal chats — [briefing](../daily/2026-12-07.md)
+
+### 📈 Industry Analysis — 2026-12-07
+- Suno proposes a "human involvement" label for AI music — [briefing](../daily/2026-12-07.md)

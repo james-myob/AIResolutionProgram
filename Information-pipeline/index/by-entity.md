@@ -874,3 +874,18 @@
 - `entity:pangram` — 2026-12-06 — CEO says AI detector not infallible — [briefing](../daily/2026-12-06.md)
 - `entity:substack` — 2026-12-06 — Has integrated Pangram — [briefing](../daily/2026-12-06.md)
 - `entity:a16z` — 2026-12-06 — Led Pangram's $50M raise — [briefing](../daily/2026-12-06.md)
+
+## `entity:cohere`
+- 2026-12-07 — Releases Transcribe 2 (2B, open) and Transcribe 2 Nano (450M) — [briefing](../daily/2026-12-07.md)
+
+## `entity:nvidia`
+- 2026-12-07 — Private 2019 Mellanox deal with Chinese regulators reported to have aided DeepSeek — [briefing](../daily/2026-12-07.md)
+
+## `entity:deepseek`
+- 2026-12-07 — V3 used Mellanox InfiniBand to offset H800 bandwidth limits — [briefing](../daily/2026-12-07.md)
+
+## `entity:openai`
+- 2026-12-07 — Seeks dismissal of Tumbler Ridge shooting suits; judge refuses to seal chats — [briefing](../daily/2026-12-07.md)
+
+## `entity:suno`
+- 2026-12-07 — Proposes human-involvement label for AI music — [briefing](../daily/2026-12-07.md)
