@@ -889,3 +889,27 @@
 
 ## `entity:suno`
 - 2026-12-07 — Proposes human-involvement label for AI music — [briefing](../daily/2026-12-07.md)
+
+## `entity:google`
+- 2026-12-08 — Ships Nano Banana 3 with layers and object-level editing — [briefing](../daily/2026-12-08.md)
+
+## `entity:canva`
+- 2026-12-08 — Launches Cora assistant on in-house models — [briefing](../daily/2026-12-08.md)
+
+## `entity:concept`
+- 2026-12-08 — Raises $18M seed (a16z) for onboarding-first agent Operator — [briefing](../daily/2026-12-08.md)
+
+## `entity:anthropic`
+- 2026-12-08 — Usage Policy bans cryptanalysis of widely used cryptography — [briefing](../daily/2026-12-08.md)
+
+## `entity:openai`
+- 2026-12-08 — Details AI-assisted Exchange/SharePoint vulnerability disclosure (NemesIIS) — [briefing](../daily/2026-12-08.md)
+
+## `entity:microsoft`
+- 2026-12-08 — Exchange/SharePoint NemesIIS flaw chain disclosed — [briefing](../daily/2026-12-08.md)
+
+## `entity:spacexai`
+- 2026-12-08 — Sued by New York Times over Grok training data — [briefing](../daily/2026-12-08.md)
+
+## `entity:nvidia`
+- 2026-12-08 — Three charged with diverting ~$2.5B of GPU servers to Megaspeed (Quick Hit) — [briefing](../daily/2026-12-08.md)

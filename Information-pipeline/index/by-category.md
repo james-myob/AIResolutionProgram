@@ -743,3 +743,15 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 ### 📈 Industry Analysis — 2026-12-07
 - Suno proposes a "human involvement" label for AI music — [briefing](../daily/2026-12-07.md)
+
+### 🧠 Models & Capabilities — 2026-12-08
+- Google ships Nano Banana 3 with layers and object-level editing — [briefing](../daily/2026-12-08.md)
+
+### 📦 Products & Tooling — 2026-12-08
+- Canva launches Cora, an AI assistant on its own models — [briefing](../daily/2026-12-08.md)
+- Concept raises $18M for an onboarding-first AI worker — [briefing](../daily/2026-12-08.md)
+
+### ⚖️ Policy, Safety & Regulation — 2026-12-08
+- Anthropic bans using Claude to break widely used cryptography — [briefing](../daily/2026-12-08.md)
+- OpenAI details AI-assisted disclosure of Exchange and SharePoint flaws — [briefing](../daily/2026-12-08.md)
+- New York Times sues SpaceXAI over Grok training data — [briefing](../daily/2026-12-08.md)
