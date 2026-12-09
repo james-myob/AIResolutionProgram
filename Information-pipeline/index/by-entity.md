@@ -913,3 +913,9 @@
 
 ## `entity:nvidia`
 - 2026-12-08 — Three charged with diverting ~$2.5B of GPU servers to Megaspeed (Quick Hit) — [briefing](../daily/2026-12-08.md)
+
+## 2026-12-09
+- entity:anthropic — Claude Explore page; token spend share — [briefing](../daily/2026-12-09.md)
+- entity:google — Gemini Minis — [briefing](../daily/2026-12-09.md)
+- entity:openai — ChatGPT violence interventions; token spend — [briefing](../daily/2026-12-09.md)
+- entity:microsoft — calls for AI laws — [briefing](../daily/2026-12-09.md)

@@ -755,3 +755,9 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - Anthropic bans using Claude to break widely used cryptography — [briefing](../daily/2026-12-08.md)
 - OpenAI details AI-assisted disclosure of Exchange and SharePoint flaws — [briefing](../daily/2026-12-08.md)
 - New York Times sues SpaceXAI over Grok training data — [briefing](../daily/2026-12-08.md)
+
+## 2026-12-09
+
+- Products & Tooling: Claude Explore page for sharing artifacts; Google Gemini Minis; OpenAI ChatGPT violence interventions — [briefing](../daily/2026-12-09.md)
+- Business & Funding: Jevons paradox weakening (Citadel/Ramp token data) — [briefing](../daily/2026-12-09.md)
+- Policy, Safety & Regulation: Microsoft calls for AI laws; Hawley data centre moratorium bill — [briefing](../daily/2026-12-09.md)
