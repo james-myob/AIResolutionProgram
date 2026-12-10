@@ -919,3 +919,10 @@
 - entity:google — Gemini Minis — [briefing](../daily/2026-12-09.md)
 - entity:openai — ChatGPT violence interventions; token spend — [briefing](../daily/2026-12-09.md)
 - entity:microsoft — calls for AI laws — [briefing](../daily/2026-12-09.md)
+
+## 2026-12-10
+- entity:anthropic — Nscale data centre pause — [briefing](../daily/2026-12-10.md)
+- entity:nvidia — chip diversion plan; control warning — [briefing](../daily/2026-12-10.md)
+- entity:google — Gemini Chrome skills; engineer resignation — [briefing](../daily/2026-12-10.md)
+- entity:meta — Muse business integrations — [briefing](../daily/2026-12-10.md)
+- entity:openai — Astra cryo-EM / CryoAnalysisBench — [briefing](../daily/2026-12-10.md)

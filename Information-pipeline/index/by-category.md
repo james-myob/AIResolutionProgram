@@ -761,3 +761,10 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - Products & Tooling: Claude Explore page for sharing artifacts; Google Gemini Minis; OpenAI ChatGPT violence interventions — [briefing](../daily/2026-12-09.md)
 - Business & Funding: Jevons paradox weakening (Citadel/Ramp token data) — [briefing](../daily/2026-12-09.md)
 - Policy, Safety & Regulation: Microsoft calls for AI laws; Hawley data centre moratorium bill — [briefing](../daily/2026-12-09.md)
+
+## 2026-12-10
+
+- Models & Capabilities: OpenAI Astra cryo-EM reconstruction and CryoAnalysisBench — [briefing](../daily/2026-12-10.md)
+- Products & Tooling: Gemini in Chrome auto-applies saved skills; Meta Muse business integrations — [briefing](../daily/2026-12-10.md)
+- Business & Funding: Nscale pauses Anthropic-linked data centre; Nvidia control warning — [briefing](../daily/2026-12-10.md)
+- Policy, Safety & Regulation: Nvidia end-to-end compliance model; Google engineer resigns over AI pace — [briefing](../daily/2026-12-10.md)
