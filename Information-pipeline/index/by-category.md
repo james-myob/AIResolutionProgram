@@ -6,6 +6,9 @@
 
 ## 🧠 Models & Capabilities
 
+### 2026-12-11
+- OpenAI releases GPT-6.3 Astra with audio/video input and a multi-hour persistent mode — [briefing](../daily/2026-12-11.md)
+
 ### 2026-11-17
 - Tencent Hy4 flash: 224B multimodal model at ~$0.07/M input tokens — [briefing](../daily/2026-11-17.md)
 
@@ -88,6 +91,10 @@
 ---
 
 ## 📦 Products & Tooling
+
+### 2026-12-11
+- Gemini in Chrome can now apply saved skills automatically — [briefing](../daily/2026-12-11.md)
+- Meta's Muse agent connects to Adobe, HubSpot, Xero, Zendesk and more — [briefing](../daily/2026-12-11.md)
 
 ### 2026-12-02
 - AWS makes Claude available on-premises via AI Factories and Bedrock — [briefing](../daily/2026-12-02.md)
@@ -190,6 +197,10 @@
 ---
 
 ## 💰 Business & Funding
+
+### 2026-12-11
+- Nscale pauses the data centre meant to host Anthropic's Nvidia compute — [briefing](../daily/2026-12-11.md)
+- Conduct raises $100M at $1.35B to map enterprise software before coding starts — [briefing](../daily/2026-12-11.md)
 
 ### 2026-12-02
 - Ora raises $75M (Sequoia, Index, Bessemer) to make websites agent-ready — [briefing](../daily/2026-12-02.md)
@@ -336,6 +347,10 @@
 ---
 
 ## ⚖️ Policy, Safety & Regulation
+
+### 2026-12-11
+- Anthropic raises misalignment risk to "low" and AI R&D automation risk to "uncertain" — [briefing](../daily/2026-12-11.md)
+- Nvidia's Huang faces Congress again over chip diversion — [briefing](../daily/2026-12-11.md)
 
 ### 2026-12-02
 - Perplexity post-mortem: persistent AI-driven attack targeting its Amazon Bedrock account — [briefing](../daily/2026-12-02.md)

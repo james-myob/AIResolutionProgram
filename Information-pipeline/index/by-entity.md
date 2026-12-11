@@ -84,6 +84,7 @@
 - 2026-08-15 — Raises $125M Series C for AI-agent security and governance platform — [briefing](../daily/2026-08-15.md)
 
 ## `entity:anthropic`
+- 2026-12-11 — Raises misalignment risk to "low", AI R&D risk to "uncertain"; delays next pretraining run to January; Nscale site hosting its compute paused — [briefing](../daily/2026-12-11.md)
 - 2026-11-03 — Amended S-1 warns it may soon meet its RSP "dramatically accelerated progress" threshold; opens paid safety research residency — [briefing](../daily/2026-11-03.md)
 - 2026-10-30 — Claude self-assessment misuse research; API request size raised to 128 MB; AI for Science expansion — [briefing](../daily/2026-10-30.md)
 - 2026-10-29 — S-1 loss reportedly mostly accounting marks (secondhand); Claude Code usage-spike complaints (quick hit, unverified) — [briefing](../daily/2026-10-29.md)
@@ -149,6 +150,7 @@
 - 2026-05-20 — 24/7 persistent agent assistant, Ultra-only at launch — [briefing](../daily/2026-05-20.md)
 
 ## `entity:google`
+- 2026-12-11 — Gemini in Chrome applies saved skills automatically — [briefing](../daily/2026-12-11.md)
 - 2026-10-07 — Releases EmbeddingGemma 2, open Apache 2.0 multimodal embeddings — [briefing](../daily/2026-10-07.md)
 - 2026-09-28 — Part of the Frontier AI Standards Agency plan with OpenAI and Anthropic — [briefing](../daily/2026-09-28.md)
 - 2026-08-16 — Ships Gemini 3.7 Flash at half the price of 3.6 Flash, three weeks after that model launched; DeepMind leadership reset (Hassabis/Kavukcuoglu/Dean) — [briefing](../daily/2026-08-16.md)
@@ -165,6 +167,7 @@
 - 2026-05-20 — Global alliance with Anthropic; Claude rolling out to 276k staff — [briefing](../daily/2026-05-20.md)
 
 ## `entity:openai`
+- 2026-12-11 — Releases GPT-6.3 Astra ($8/$40 per M tokens, persistent mode, audio/video input) — [briefing](../daily/2026-12-11.md)
 - 2026-11-03 — Signs four Abu Dhabi agreements; LifeVal everyday-task benchmark (secondhand); GPT-6 Astra cited in weight-space paper — [briefing](../daily/2026-11-03.md)
 - 2026-10-30 — Teen weapons-info limits and violence-chat auto-end; monitoring system disclosure; Codex limits doubled — [briefing](../daily/2026-10-30.md)
 - 2026-10-29 — Monthly API credits for ChatGPT Pro and Business — [briefing](../daily/2026-10-29.md)
@@ -211,6 +214,7 @@
 - 2026-05-21 — Released Apache 2.0; 218B total/25B active params; W4A4 quantisation; 48 languages — [briefing](../daily/2026-05-21.md)
 
 ## `entity:meta`
+- 2026-12-11 — Muse agent adds Adobe, HubSpot, Xero, Zendesk and other business integrations — [briefing](../daily/2026-12-11.md)
 - 2026-10-19 — Muse Spark Open (816B MoE, 42B active) released under restrictive Muse licence; Lambert says US open weights now 'behind but relevant' — [briefing](../daily/2026-10-19.md)
 - 2026-09-29 — Muse cited as the comparison point for OpenAI's dots — [briefing](../daily/2026-09-29.md)
 - 2026-09-28 — Muse agent blocked by Amazon; auto-reply mishap shows agent-liability risk — [briefing](../daily/2026-09-28.md)
@@ -218,6 +222,7 @@
 - 2026-05-21 — 8,000 layoffs (10% workforce); $145B AI capex; Q1 record $56.31B revenue — [briefing](../daily/2026-05-21.md)
 
 ## `entity:nvidia`
+- 2026-12-11 — Huang outlines chip-diversion plan, faces Congress again; stepping back from neocloud financing backstops — [briefing](../daily/2026-12-11.md)
 - 2026-09-29 — Releases Open Agent Safety Platform (OpenShell + Sentry) — [briefing](../daily/2026-09-29.md)
 - 2026-08-25 — Details 88-core Vera CPU at Hot Chips 2026; claims ~1.8x throughput on agentic workloads — [briefing](../daily/2026-08-25.md)
 - 2026-07-01 — Blackwell stack cuts DeepSeek V4 inference cost up to 5x in a month — [briefing](../daily/2026-07-01.md)
@@ -919,3 +924,18 @@
 - entity:google — Gemini Minis — [briefing](../daily/2026-12-09.md)
 - entity:openai — ChatGPT violence interventions; token spend — [briefing](../daily/2026-12-09.md)
 - entity:microsoft — calls for AI laws — [briefing](../daily/2026-12-09.md)
+
+## `entity:gpt-6-3-astra`
+- 2026-12-11 — OpenAI flagship; 67.3% Terminal-Bench 4.1 (vendor-reported), unchanged API pricing — [briefing](../daily/2026-12-11.md)
+
+## `entity:gemini`
+- 2026-12-11 — Chrome skills now trigger automatically on matching pages — [briefing](../daily/2026-12-11.md)
+
+## `entity:muse`
+- 2026-12-11 — Meta business agent; approval required before it publishes, sends or spends — [briefing](../daily/2026-12-11.md)
+
+## `entity:nscale`
+- 2026-12-11 — Pauses Monarch campus (West Virginia) pending financing, possibly into 2027 — [briefing](../daily/2026-12-11.md)
+
+## `entity:conduct`
+- 2026-12-11 — Raises $100M at $1.35B led by Iconiq; maps enterprise software before coding — [briefing](../daily/2026-12-11.md)
