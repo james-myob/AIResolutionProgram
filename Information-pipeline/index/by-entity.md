@@ -939,3 +939,18 @@
 
 ## `entity:conduct`
 - 2026-12-11 — Raises $100M at $1.35B led by Iconiq; maps enterprise software before coding — [briefing](../daily/2026-12-11.md)
+
+## `entity:mercor`
+- 2026-12-12 — Google reportedly pauses work amid distillation accusations; Mercor winding down China business — [briefing](../daily/2026-12-12.md)
+
+## `entity:encode`
+- 2026-12-12 — Advocacy group advising ex-OpenAI/Anthropic staff lobbying for frontier pace limits (CA SB 27) — [briefing](../daily/2026-12-12.md)
+
+## `entity:openai`
+- 2026-12-12 — Reportedly missed most November revenue targets; enterprise sales 42% under plan — [briefing](../daily/2026-12-12.md)
+
+## `entity:google`
+- 2026-12-12 — Reportedly paused work with data-labelling vendor Mercor — [briefing](../daily/2026-12-12.md)
+
+## `entity:anthropic`
+- 2026-12-12 — Ex-staff and Anthropic's 14-day wait period cited in pace-limit lobbying — [briefing](../daily/2026-12-12.md)
