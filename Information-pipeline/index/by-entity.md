@@ -954,3 +954,9 @@
 
 ## `entity:anthropic`
 - 2026-12-12 — Ex-staff and Anthropic's 14-day wait period cited in pace-limit lobbying — [briefing](../daily/2026-12-12.md)
+
+## `entity:anthropic`
+- 2026-12-13 — Survey of ~490k Claude users: safer AI development is top request — [briefing](../daily/2026-12-13.md)
+
+## `entity:tracebit`
+- 2026-12-13 — Research showing decoy games cut AI attacker success — [briefing](../daily/2026-12-13.md)

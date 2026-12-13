@@ -781,3 +781,8 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 - Business & Funding: OpenAI reportedly misses November revenue targets (WSJ via TechCrunch); Google reportedly pauses work with Mercor — [briefing](../daily/2026-12-12.md)
 - Policy, Safety & Regulation: Ex-lab safety staff lobby for frontier pace limits (CA SB 27) — [briefing](../daily/2026-12-12.md)
+
+## 2026-12-13
+
+- Business & Funding: Claude users' top request is safer AI development (Anthropic survey, via TechCrunch) — [briefing](../daily/2026-12-13.md)
+- Research & Papers: Decoy games (Tetris etc.) slow AI-driven cyberattacks (Tracebit) — [briefing](../daily/2026-12-13.md)
