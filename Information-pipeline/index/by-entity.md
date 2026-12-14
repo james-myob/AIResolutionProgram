@@ -960,3 +960,8 @@
 
 ## `entity:tracebit`
 - 2026-12-13 — Research showing decoy games cut AI attacker success — [briefing](../daily/2026-12-13.md)
+
+## 2026-12-14 additions
+- `entity:openai` — 2026-12-14 — Launches Skydive (fast macOS computer use) and publishes Dean Ball's insurance essay — [briefing](../daily/2026-12-14.md)
+- `entity:chatgpt` — 2026-12-14 — Skydive computer-use mode in desktop app for Pro and Business Premium — [briefing](../daily/2026-12-14.md)
+- `entity:dean-ball` — 2026-12-14 — Argues insurance as middle path between self-governance and FDA-style approval — [briefing](../daily/2026-12-14.md)

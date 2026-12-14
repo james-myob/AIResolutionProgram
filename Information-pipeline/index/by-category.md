@@ -786,3 +786,8 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 - Business & Funding: Claude users' top request is safer AI development (Anthropic survey, via TechCrunch) — [briefing](../daily/2026-12-13.md)
 - Research & Papers: Decoy games (Tetris etc.) slow AI-driven cyberattacks (Tracebit) — [briefing](../daily/2026-12-13.md)
+
+## 2026-12-14
+
+- Products & Tooling: OpenAI launches Skydive, a 10x-faster computer-use mode for ChatGPT on macOS — [briefing](../daily/2026-12-14.md)
+- Policy, Safety & Regulation: Dean Ball on OpenAI's site: liability insurance as a middle path for frontier AI governance — [briefing](../daily/2026-12-14.md)
