@@ -965,3 +965,11 @@
 - `entity:openai` — 2026-12-14 — Launches Skydive (fast macOS computer use) and publishes Dean Ball's insurance essay — [briefing](../daily/2026-12-14.md)
 - `entity:chatgpt` — 2026-12-14 — Skydive computer-use mode in desktop app for Pro and Business Premium — [briefing](../daily/2026-12-14.md)
 - `entity:dean-ball` — 2026-12-14 — Argues insurance as middle path between self-governance and FDA-style approval — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-15 additions
+- `entity:openai` — 2026-12-15 — Enterprise usage report, preserving-human-understanding commitments, exploit-adaptation research — [briefing](../daily/2026-12-15.md)
+- `entity:anthropic` — 2026-12-15 — Disrupts Russian deceptive recruitment operation using Claude — [briefing](../daily/2026-12-15.md)
+- `entity:claude` — 2026-12-15 — Used for back-office tasks by recruitment front; some requests refused — [briefing](../daily/2026-12-15.md)
+- `entity:codex` — 2026-12-15 — Asana migration done in ~2 weeks vs ~5 years expected (OpenAI report) — [briefing](../daily/2026-12-15.md)
+- `entity:asana` — 2026-12-15 — Codex agents case study — [briefing](../daily/2026-12-15.md)
+- `entity:skala-technologies` — 2026-12-15 — Moscow front banned from Claude for deceptive recruitment — [briefing](../daily/2026-12-15.md)

@@ -791,3 +791,10 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 - Products & Tooling: OpenAI launches Skydive, a 10x-faster computer-use mode for ChatGPT on macOS — [briefing](../daily/2026-12-14.md)
 - Policy, Safety & Regulation: Dean Ball on OpenAI's site: liability insurance as a middle path for frontier AI governance — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-15
+
+- Industry Analysis: OpenAI: enterprise AI usage doubled in 2026, leader/laggard gap widened 4.9x to 8.1x; agentic 76% of output tokens — [briefing](../daily/2026-12-15.md)
+- Policy, Safety & Regulation: Anthropic bans accounts used by Russian front for deceptive military recruitment — [briefing](../daily/2026-12-15.md)
+- Policy, Safety & Regulation: OpenAI commits to preserving human understanding (plus "judgement bubble" essay) — [briefing](../daily/2026-12-15.md)
+- Research & Papers: OpenAI: AI-guided exploit adaptation beat scripted exploit on NGINX HTTP/2 — [briefing](../daily/2026-12-15.md)
