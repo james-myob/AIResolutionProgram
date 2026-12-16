@@ -965,3 +965,9 @@
 - `entity:openai` — 2026-12-14 — Launches Skydive (fast macOS computer use) and publishes Dean Ball's insurance essay — [briefing](../daily/2026-12-14.md)
 - `entity:chatgpt` — 2026-12-14 — Skydive computer-use mode in desktop app for Pro and Business Premium — [briefing](../daily/2026-12-14.md)
 - `entity:dean-ball` — 2026-12-14 — Argues insurance as middle path between self-governance and FDA-style approval — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-16 additions
+- `entity:anthropic` — 2026-12-16 — Model Hardware Standard with Arm; evaluator policy principles; disrupts deceptive recruitment operation — [briefing](../daily/2026-12-16.md)
+- `entity:arm` — 2026-12-16 — Co-develops the Model Hardware Standard — [briefing](../daily/2026-12-16.md)
+- `entity:claude` — 2026-12-16 — Misused in a deceptive recruitment operation, accounts banned — [briefing](../daily/2026-12-16.md)
+- `entity:openai` — 2026-12-16 — Enterprise usage-gap report, weird-machine exploit research, human-understanding commitments — [briefing](../daily/2026-12-16.md)

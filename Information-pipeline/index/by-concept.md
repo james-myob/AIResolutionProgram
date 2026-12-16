@@ -39,3 +39,6 @@ A concept earns an entry when the term is genuinely new in the discourse or bein
 
 ## `concept:recursive-self-improvement-speed-limit`
 - 2026-11-30 — Mandatory wait before a new model is used to build its successor (Amodei: 60-90 days proposed; Anthropic 14 days voluntary) — [briefing](../daily/2026-11-30.md)
+
+## `concept:dynamic-weird-machine-programming`
+- 2026-12-16 — A model tailors an exploit's payload and technique at runtime to the target's memory state instead of using one fixed exploit (OpenAI GPT-6 Cyber vs NGINX) — [briefing](../daily/2026-12-16.md)

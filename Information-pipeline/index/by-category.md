@@ -791,3 +791,12 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 - Products & Tooling: OpenAI launches Skydive, a 10x-faster computer-use mode for ChatGPT on macOS — [briefing](../daily/2026-12-14.md)
 - Policy, Safety & Regulation: Dean Ball on OpenAI's site: liability insurance as a middle path for frontier AI governance — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-16
+
+- Products & Tooling: Anthropic, Arm and HHMI Janelia release the Model Hardware Standard for agents controlling physical devices — [briefing](../daily/2026-12-16.md)
+- Research & Papers: OpenAI shows a model tailoring a live NGINX exploit at runtime ("dynamic weird machine programming") — [briefing](../daily/2026-12-16.md)
+- Policy, Safety & Regulation: Anthropic's seven principles for embedding independent evaluators in frontier labs — [briefing](../daily/2026-12-16.md)
+- Policy, Safety & Regulation: Anthropic disrupts a Claude-enabled deceptive recruitment operation for Russia's war — [briefing](../daily/2026-12-16.md)
+- Policy, Safety & Regulation: OpenAI commits to preserving human understanding, no fully automated recursive self-improvement — [briefing](../daily/2026-12-16.md)
+- Industry Analysis: OpenAI says the frontier-vs-typical firm AI usage gap widened from 4.9x to 8.1x — [briefing](../daily/2026-12-16.md)
