@@ -965,3 +965,13 @@
 - `entity:openai` — 2026-12-14 — Launches Skydive (fast macOS computer use) and publishes Dean Ball's insurance essay — [briefing](../daily/2026-12-14.md)
 - `entity:chatgpt` — 2026-12-14 — Skydive computer-use mode in desktop app for Pro and Business Premium — [briefing](../daily/2026-12-14.md)
 - `entity:dean-ball` — 2026-12-14 — Argues insurance as middle path between self-governance and FDA-style approval — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-17 additions
+- `entity:google` — 2026-12-17 — Gemini Titanium and Gemini Live Duplex launches — [briefing](../daily/2026-12-17.md)
+- `entity:google-deepmind` — 2026-12-17 — Gemini Titanium cyber-defence model — [briefing](../daily/2026-12-17.md)
+- `entity:gemini-titanium` — 2026-12-17 — Restricted cyber-defence model, $6/$30 per M tokens — [briefing](../daily/2026-12-17.md)
+- `entity:wiz` — 2026-12-17 — Integrating Titanium into Red Agent pentesting — [briefing](../daily/2026-12-17.md)
+- `entity:anthropic` — 2026-12-17 — Claude Conjectures, evaluator-policy principles, recruitment-misuse report — [briefing](../daily/2026-12-17.md)
+- `entity:claude` — 2026-12-17 — Used for biology conjectures; misused in recruitment operation — [briefing](../daily/2026-12-17.md)
+- `entity:openai` — 2026-12-17 — Enterprise AI adoption gap data — [briefing](../daily/2026-12-17.md)
+- `entity:nvidia` — 2026-12-17 — Reported suspension of some China chip shipments (Quick Hit) — [briefing](../daily/2026-12-17.md)

@@ -791,3 +791,12 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 
 - Products & Tooling: OpenAI launches Skydive, a 10x-faster computer-use mode for ChatGPT on macOS — [briefing](../daily/2026-12-14.md)
 - Policy, Safety & Regulation: Dean Ball on OpenAI's site: liability insurance as a middle path for frontier AI governance — [briefing](../daily/2026-12-14.md)
+
+## 2026-12-17
+
+- Models & Capabilities: Google launches Gemini Titanium cyber-defence model via restricted Fairwind Beacon tier — [briefing](../daily/2026-12-17.md)
+- Products & Tooling: Google ships Gemini Live and Live Duplex conversational models — [briefing](../daily/2026-12-17.md)
+- Research & Papers: Anthropic releases Claude Conjectures, AI-generated biology hypotheses with up to $100M grants — [briefing](../daily/2026-12-17.md)
+- Policy, Safety & Regulation: Anthropic's seven principles for embedding independent evaluators in frontier labs — [briefing](../daily/2026-12-17.md)
+- Policy, Safety & Regulation: Anthropic disrupts Claude use in deceptive recruitment operation for Russia's war — [briefing](../daily/2026-12-17.md)
+- Industry Analysis: OpenAI says gap between frontier and typical companies' AI use is widening (8.1x tokens per user) — [briefing](../daily/2026-12-17.md)
