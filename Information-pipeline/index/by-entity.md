@@ -975,3 +975,8 @@
 - `entity:claude` — 2026-12-17 — Used for biology conjectures; misused in recruitment operation — [briefing](../daily/2026-12-17.md)
 - `entity:openai` — 2026-12-17 — Enterprise AI adoption gap data — [briefing](../daily/2026-12-17.md)
 - `entity:nvidia` — 2026-12-17 — Reported suspension of some China chip shipments (Quick Hit) — [briefing](../daily/2026-12-17.md)
+- `entity:openai` — 2026-12-19 — GPT-Live-1.2, Intelligent UI, agent-oversight study — [briefing](../daily/2026-12-19.md)
+- `entity:chatgpt` — 2026-12-19 — Live video/screen sharing; Intelligent UI — [briefing](../daily/2026-12-19.md)
+- `entity:gpt-live-1-2` — 2026-12-19 — Full-duplex video voice model, in ChatGPT and API — [briefing](../daily/2026-12-19.md)
+- `entity:codex` — 2026-12-19 — Subject of OpenAI oversight study; used to optimise Intelligent UI — [briefing](../daily/2026-12-19.md)
+- `entity:databricks` — 2026-12-19 — Open-sources Unity Ontology — [briefing](../daily/2026-12-19.md)
