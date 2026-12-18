@@ -800,3 +800,10 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - Policy, Safety & Regulation: Anthropic's seven principles for embedding independent evaluators in frontier labs — [briefing](../daily/2026-12-17.md)
 - Policy, Safety & Regulation: Anthropic disrupts Claude use in deceptive recruitment operation for Russia's war — [briefing](../daily/2026-12-17.md)
 - Industry Analysis: OpenAI says gap between frontier and typical companies' AI use is widening (8.1x tokens per user) — [briefing](../daily/2026-12-17.md)
+
+## 2026-12-19
+
+- Models & Capabilities: OpenAI releases GPT-Live-1.2 with full-duplex video — [briefing](../daily/2026-12-19.md)
+- Products & Tooling: OpenAI explains how ChatGPT builds "Intelligent UI" answers — [briefing](../daily/2026-12-19.md)
+- Products & Tooling: Databricks open-sources Unity Ontology as an agent context layer — [briefing](../daily/2026-12-19.md)
+- Research & Papers: OpenAI measures human oversight of agent-run AI research (Codex disclosed under half of consequential decisions) — [briefing](../daily/2026-12-19.md)
