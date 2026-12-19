@@ -67,3 +67,7 @@ A pick that's been consumed can be checked off with `[x]` (and optionally annota
 ## 2026-12-17
 
 - [ ] 🎙️ **The State of Agent Engineering — Harrison Chase & Julia Schottenstein** — Latent Space · Podcast (80 min) · [link](https://latent.space/p/langchain-agents/) · *Practitioner view of where agent building stands.*
+
+## 2026-12-20
+
+- [ ] 🎙️ **Dark Factories Are Total Bullshit — Mike Cannon-Brookes** — Latent Space · Podcast (56 min) · [link](https://latent.space/p/atlassian/) · *Atlassian CEO critiques fully autonomous "dark factory" software.*
