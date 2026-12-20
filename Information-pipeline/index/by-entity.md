@@ -982,3 +982,6 @@
 - `entity:thinking-machines` — 2026-12-20 — Inkling Interaction duplex model preview — [briefing](../daily/2026-12-20.md)
 - `entity:google` — 2026-12-20 — Gemini Live Duplex 1 / Helium (via Latent Space) — [briefing](../daily/2026-12-20.md)
 - `entity:codex` — 2026-12-20 — Subject of OpenAI oversight study — [briefing](../daily/2026-12-20.md)
+- `entity:openai` — 2026-12-21 — ChatGPT for Marketing plugin; Skydive reaches Windows (Quick Hit) — [briefing](../daily/2026-12-21.md)
+- `entity:chatgpt` — 2026-12-21 — Marketing plugin — [briefing](../daily/2026-12-21.md)
+- `entity:simon-willison` — 2026-12-21 — Code/text divide quote; Datasette advent Day 19 (Quick Hits) — [briefing](../daily/2026-12-21.md)

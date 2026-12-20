@@ -807,3 +807,8 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - Products & Tooling: Databricks open-sources Unity Ontology context layer for enterprise agents — [briefing](../daily/2026-12-20.md)
 - Research & Papers: OpenAI measures human oversight of agent-made research decisions — [briefing](../daily/2026-12-20.md)
 - Policy, Safety & Regulation: Anthropic to block pretraining-research help on next Opus model — [briefing](../daily/2026-12-20.md)
+
+## 2026-12-21
+
+- Products & Tooling: OpenAI launches ChatGPT for Marketing plugin — [briefing](../daily/2026-12-21.md)
+
