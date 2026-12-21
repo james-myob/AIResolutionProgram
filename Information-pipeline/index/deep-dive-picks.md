@@ -71,3 +71,7 @@ A pick that's been consumed can be checked off with `[x]` (and optionally annota
 ## 2026-12-20
 
 - [ ] 🎙️ **Dark Factories Are Total Bullshit — Mike Cannon-Brookes** — Latent Space · Podcast (56 min) · [link](https://latent.space/p/atlassian/) · *Atlassian CEO critiques fully autonomous "dark factory" software.*
+
+## 2026-12-22
+
+- [ ] 🎙️ **How Y Combinator Reinvented Itself for AI — Jared Friedman** — Latent Space · Podcast (runtime not stated) · [link](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) · *How YC startups hit $2M ARR in a batch; building for agents.*

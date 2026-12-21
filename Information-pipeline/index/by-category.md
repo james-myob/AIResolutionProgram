@@ -807,3 +807,13 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - Products & Tooling: Databricks open-sources Unity Ontology context layer for enterprise agents — [briefing](../daily/2026-12-20.md)
 - Research & Papers: OpenAI measures human oversight of agent-made research decisions — [briefing](../daily/2026-12-20.md)
 - Policy, Safety & Regulation: Anthropic to block pretraining-research help on next Opus model — [briefing](../daily/2026-12-20.md)
+
+## Appended 2026-12-22
+### 🧠 Models & Capabilities — 2026-12-22
+- Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices — [briefing](../daily/2026-12-22.md)
+- OpenAI's GPT-Ada helps physicists on decades-old problems — [briefing](../daily/2026-12-22.md)
+### 📦 Products & Tooling — 2026-12-22
+- OpenAI launches Voyager early-access programme — [briefing](../daily/2026-12-22.md)
+- OpenAI introduces GPT-6.2 Cyber for vetted security teams — [briefing](../daily/2026-12-22.md)
+### ⚖️ Policy, Safety & Regulation — 2026-12-22
+- Anthropic publishes Claude constitution v2 and alignment reports — [briefing](../daily/2026-12-22.md)

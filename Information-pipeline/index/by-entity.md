@@ -982,3 +982,11 @@
 - `entity:thinking-machines` — 2026-12-20 — Inkling Interaction duplex model preview — [briefing](../daily/2026-12-20.md)
 - `entity:google` — 2026-12-20 — Gemini Live Duplex 1 / Helium (via Latent Space) — [briefing](../daily/2026-12-20.md)
 - `entity:codex` — 2026-12-20 — Subject of OpenAI oversight study — [briefing](../daily/2026-12-20.md)
+
+## 2026-12-22 additions
+- `entity:anthropic` — 2026-12-22 — Opus 5.6/Sonnet 5.6; constitution v2 — [briefing](../daily/2026-12-22.md)
+- `entity:claude` — 2026-12-22 — Opus 5.6/Sonnet 5.6; constitution v2 — [briefing](../daily/2026-12-22.md)
+- `entity:claude-opus-5-6` — 2026-12-22 — Released at $4/$20 per M tokens — [briefing](../daily/2026-12-22.md)
+- `entity:openai` — 2026-12-22 — Voyager, GPT-Ada, GPT-6.2 Cyber — [briefing](../daily/2026-12-22.md)
+- `entity:gpt-ada` — 2026-12-22 — First Voyager model; physics results — [briefing](../daily/2026-12-22.md)
+- `entity:codex` — 2026-12-22 — GPT-Ada coming to Codex — [briefing](../daily/2026-12-22.md)
