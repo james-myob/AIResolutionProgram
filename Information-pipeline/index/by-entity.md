@@ -990,3 +990,18 @@
 - `entity:openai` — 2026-12-22 — Voyager, GPT-Ada, GPT-6.2 Cyber — [briefing](../daily/2026-12-22.md)
 - `entity:gpt-ada` — 2026-12-22 — First Voyager model; physics results — [briefing](../daily/2026-12-22.md)
 - `entity:codex` — 2026-12-22 — GPT-Ada coming to Codex — [briefing](../daily/2026-12-22.md)
+
+## `entity:openai` (2026-12-23 addition)
+- 2026-12-23 — ChatGPT for Financial Services update; Toronto office; mandatory safety cases — [briefing](../daily/2026-12-23.md)
+
+## `entity:anthropic` (2026-12-23 addition)
+- 2026-12-23 — Opus 5.6 / Sonnet 5.6 cost-per-task analysis, #DeClaude backlash — [briefing](../daily/2026-12-23.md)
+
+## `entity:claude-opus-5-6`
+- 2026-12-23 — Tops Artificial Analysis index at 65; $1.42/task at low effort — [briefing](../daily/2026-12-23.md)
+
+## `entity:gpt-6-3-astra` (2026-12-23 addition)
+- 2026-12-23 — Powers ChatGPT for Financial Services update — [briefing](../daily/2026-12-23.md)
+
+## `entity:databricks`
+- 2026-12-23 — Open-sources Unity Ontology — [briefing](../daily/2026-12-23.md)

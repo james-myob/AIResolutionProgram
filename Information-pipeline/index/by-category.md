@@ -817,3 +817,14 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - OpenAI introduces GPT-6.2 Cyber for vetted security teams — [briefing](../daily/2026-12-22.md)
 ### ⚖️ Policy, Safety & Regulation — 2026-12-22
 - Anthropic publishes Claude constitution v2 and alignment reports — [briefing](../daily/2026-12-22.md)
+
+### 🧠 Models & Capabilities — 2026-12-23
+- Opus 5.6 tops Artificial Analysis index; cost-per-task is the real story — [briefing](../daily/2026-12-23.md)
+### 📦 Products & Tooling — 2026-12-23
+- OpenAI updates ChatGPT for Financial Services on GPT-6.3 Astra — [briefing](../daily/2026-12-23.md)
+### 💼 Business & Funding — 2026-12-23
+- OpenAI opens Toronto office — [briefing](../daily/2026-12-23.md)
+### ⚖️ Policy, Safety & Regulation — 2026-12-23
+- OpenAI mandates approved safety cases for inference-based research — [briefing](../daily/2026-12-23.md)
+### 📈 Industry Analysis — 2026-12-23
+- Databricks open-sources Unity Ontology; the context-layer battle — [briefing](../daily/2026-12-23.md)
