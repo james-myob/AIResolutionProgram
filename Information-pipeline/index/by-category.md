@@ -828,3 +828,8 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - OpenAI mandates approved safety cases for inference-based research — [briefing](../daily/2026-12-23.md)
 ### 📈 Industry Analysis — 2026-12-23
 - Databricks open-sources Unity Ontology; the context-layer battle — [briefing](../daily/2026-12-23.md)
+
+## 2026-12-24 additions (appended)
+- 🧠 Models & Capabilities: OpenAI previews editable animation with GPT-Ada under Voyager — [briefing](../daily/2026-12-24.md)
+- 📈 Industry Analysis: Claude Code lead says "software singularity" — Claude writes nearly all Anthropic code — [briefing](../daily/2026-12-24.md)
+- 🛠️ Product Practice: OpenAI on Persistent Mode, Skydive and Dots — [briefing](../daily/2026-12-24.md)

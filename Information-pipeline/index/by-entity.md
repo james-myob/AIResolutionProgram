@@ -1005,3 +1005,8 @@
 
 ## `entity:databricks`
 - 2026-12-23 — Open-sources Unity Ontology — [briefing](../daily/2026-12-23.md)
+
+## 2026-12-24 additions (appended)
+- `entity:openai` — GPT-Ada animation preview; agentic coding modes — [briefing](../daily/2026-12-24.md)
+- `entity:anthropic` — Claude writes nearly all merged code — [briefing](../daily/2026-12-24.md)
+- `entity:claude-code` — Cherny "software singularity" — [briefing](../daily/2026-12-24.md)

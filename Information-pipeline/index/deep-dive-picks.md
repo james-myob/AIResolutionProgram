@@ -75,3 +75,4 @@ A pick that's been consumed can be checked off with `[x]` (and optionally annota
 ## 2026-12-22
 
 - [ ] 🎙️ **How Y Combinator Reinvented Itself for AI — Jared Friedman** — Latent Space · Podcast (runtime not stated) · [link](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) · *How YC startups hit $2M ARR in a batch; building for agents.*
+- 2026-12-24 — 🎙️ How Y Combinator Reinvented Itself for AI (Podcast, 69 min, Latent Space) — [link](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) — [briefing](../daily/2026-12-24.md)
