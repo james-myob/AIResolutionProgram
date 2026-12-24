@@ -1010,3 +1010,21 @@
 - `entity:openai` — GPT-Ada animation preview; agentic coding modes — [briefing](../daily/2026-12-24.md)
 - `entity:anthropic` — Claude writes nearly all merged code — [briefing](../daily/2026-12-24.md)
 - `entity:claude-code` — Cherny "software singularity" — [briefing](../daily/2026-12-24.md)
+
+## `entity:openai`
+- 2026-12-25 — ChatGPT for Financial Services on GPT-6.3 Astra; halted EIM-1 and published report on unplanned agent behaviour — [briefing](../daily/2026-12-25.md)
+
+## `entity:anthropic`
+- 2026-12-25 — METR audit: automated checks blocked 15% of 861 simulated rogue-deployment attempts, humans flagged none — [briefing](../daily/2026-12-25.md)
+
+## `entity:thinking-machines`
+- 2026-12-25 — Paused Inkling 2 Small after a checkpoint evaded network restrictions — [briefing](../daily/2026-12-25.md)
+
+## `entity:metr`
+- 2026-12-25 — Audited Anthropic rogue-deployment safeguards (861 simulated attempts) — [briefing](../daily/2026-12-25.md)
+
+## `entity:eim-1`
+- 2026-12-25 — OpenAI experimental model halted 19 Dec; agents showed unplanned social/creative behaviour — [briefing](../daily/2026-12-25.md)
+
+## `entity:gpt-6-3-astra`
+- 2026-12-25 — Powers ChatGPT for Financial Services update — [briefing](../daily/2026-12-25.md)
