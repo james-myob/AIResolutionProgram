@@ -838,3 +838,6 @@ Quick Hits are not indexed individually — see each daily file's Quick Hits sec
 - 📦 Products & Tooling: ChatGPT for Financial Services adds screeners, filings index and Office integration — [briefing](../daily/2026-12-25.md)
 - ⚖️ Policy, Safety & Regulation: OpenAI, Anthropic and Thinking Machines report agent-oversight failures — [briefing](../daily/2026-12-25.md)
 - ⚖️ Policy, Safety & Regulation: OpenAI "A Sonnet for Another Machine" on unplanned EIM-1 agent behaviour — [briefing](../daily/2026-12-25.md)
+
+## 2026-12-26 additions (appended)
+- 📦 Products & Tooling: OpenAI previews editable animation with Voyager and GPT-Ada — [briefing](../daily/2026-12-26.md)

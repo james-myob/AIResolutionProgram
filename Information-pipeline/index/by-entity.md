@@ -1028,3 +1028,12 @@
 
 ## `entity:gpt-6-3-astra`
 - 2026-12-25 — Powers ChatGPT for Financial Services update — [briefing](../daily/2026-12-25.md)
+
+## `entity:openai`
+- 2026-12-26 — "Animating worlds" preview of editable animation on Voyager models — [briefing](../daily/2026-12-26.md)
+
+## `entity:gpt-ada`
+- 2026-12-26 — Writes code and drives 3D tools for editable animation — [briefing](../daily/2026-12-26.md)
+
+## `entity:openai-voyager`
+- 2026-12-26 — Models behind the animation preview — [briefing](../daily/2026-12-26.md)
